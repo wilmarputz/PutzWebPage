@@ -1,0 +1,16 @@
+.text-type {
+  display: inline-block;
+  white-space: pre-wrap;
+}
+
+.text-type__cursor {
+  margin-left: 0.15em;
+  display: inline-block;
+  opacity: 1;
+  color: inherit;
+  font-weight: inherit;
+}
+
+.text-type__cursor--hidden {
+  display: none;
+}
