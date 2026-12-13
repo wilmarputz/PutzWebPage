@@ -919,11 +919,8 @@ export const projects: Project[] = [
     group: "selected-builds",
     status: "paused",
     primaryType: "VIRTUAL CONCIERGE CONCEPT",
-    repositoryUrl: "https://github.com/wilmarputz/HostySite",
+    repositoryUrl: "https://github.com/wilmarputz/HostyBot",
     repositoryUrls: [
-      "https://github.com/wilmarputz/HostWiseSite",
-      "https://github.com/wilmarputz/HostWiseBot",
-      "https://github.com/wilmarputz/HostySite",
       "https://github.com/wilmarputz/HostyBot",
     ],
     timelineId: "sportsbuddy-small-builds",
